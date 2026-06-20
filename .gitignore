@@ -1,0 +1,39 @@
+# =========================
+# Virtual Environment
+# =========================
+v/
+venv/
+env/
+
+# =========================
+# Python Cache & Compiled Files
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Pytest & Testing Cache
+# =========================
+.pytest_cache/
+CACHEDIR.TAG
+.coverage
+htmlcov/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+
+# =========================
+# IDE & OS Files
+# =========================
+.vscode/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Docker Volumes (Mencegah data DB ikut terupload)
+# =========================
+pg_data/
+broker_data/
